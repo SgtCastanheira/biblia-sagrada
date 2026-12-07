@@ -1,6 +1,22 @@
 {
-  "geradoEm": "2026-12-06T17:55:32.515Z",
+  "geradoEm": "2026-12-07T22:56:10.386Z",
   "itens": [
+    {
+      "titulo": "Igrejas são atacadas na Cisjordânia",
+      "resumo": "Líderes cristãos denunciaram ataques, incluindo incêndios e atos de vandalismo",
+      "data": "2026-12-07T15:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/ataques-a-igrejas-aumentam-tensao-na-palestina/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04220840/View-on-Bethlehem-church-bell-scaled.avif"
+    },
+    {
+      "titulo": "Menino de nove anos vence o medo com a fé na Síria",
+      "resumo": "Conheça Elie, um menino que encontrou força em Jesus após sobreviver a um ataque",
+      "data": "2026-12-07T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/menino-de-9-anos-vence-o-medo-com-a-fe-na-siria/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04161454/Landscape-SY_Elie-holding-a-paper-angel-5-2026_0033496.avif"
+    },
     {
       "titulo": "Nigéria: ataques a comunidades cristãs causam mais de 70 mortes",
       "resumo": "A violência também deixou mais de mil casas incendiadas no estado de Plateau",
@@ -144,22 +160,6 @@
       "fonte": "Guiame",
       "url": "https://guiame.com.br/colunistas/matheus-grismaldi/o-caso-das-mulheres-afegas-expoe-um-problema-maior-julgar-antes-de-compreender.html",
       "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/480791790-mulher-afega.png"
-    },
-    {
-      "titulo": "O novo mapa das missões: O Sul Global já envia quase metade dos missionários do mundo",
-      "resumo": "Durante muito tempo, falar de missões transculturais era lembrar de missionários europeus e norte-americanos atravessando oceanos rumo à África, à Ásia e à América Latina. Esse legado é inegável. Mas o cenário está…",
-      "data": "2026-12-02T16:23:47.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/colunistas/lierte-soares/o-novo-mapa-das-missoes-o-sul-global-ja-envia-quase-metade-dos-missionarios-do-mundo.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/3306677160-missao.png"
-    },
-    {
-      "titulo": "Menina ora a Jesus pela primeira vez e escapa de casamento forçado aos 15 anos",
-      "resumo": "Uma menina de 15 anos que orava para não ser obrigada a se casar ainda na adolescência testemunhou a resposta de sua oração após participar de estudos bíblicos na Índia. Após conhecer Jesus, Savani pediu ajuda ao Senhor…",
-      "data": "2026-12-02T15:38:32.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/menina-ora-jesus-pela-primeira-vez-e-escapa-de-casamento-forcado-aos-15-anos.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/548809443-adolescente-teve-os-planos-de-casamento-cancelados-apos-oracoes.jpeg"
     }
   ]
 }
