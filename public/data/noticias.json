@@ -1,6 +1,30 @@
 {
-  "geradoEm": "2026-12-07T22:56:10.386Z",
+  "geradoEm": "2026-12-08T21:24:27.609Z",
   "itens": [
+    {
+      "titulo": "Dois jovens cristãos são mortos na Síria",
+      "resumo": "Os assassinatos ampliaram o sentimento de insegurança na região de Saydnaya",
+      "data": "2026-12-08T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/dois-jovens-cristaos-sao-mortos-na-siria/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04235559/Landscape-SY_Flag-in-The-streets-of-Damascus-Syria-CPA-Fearless-and-suburbs-08-2025_0028221.avif"
+    },
+    {
+      "titulo": "Missiólogo diz que filhos de imigrantes são o futuro da Igreja nos EUA e Europa",
+      "resumo": "O pastor e missiólogo Lierte Soares afirmou que os filhos de imigrantes serão o futuro da Igreja nos países que vivem o período pós-cristão , como os Estados Unidos e nações da Europa. Em entrevista ao Guiame , o pastor…",
+      "data": "2026-12-07T20:12:25.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/mundo-cristao/missiologo-diz-que-filhos-de-imigrantes-sao-o-futuro-da-igreja-nos-eua-e-europa.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/2311379801-lierte-soares.jpg"
+    },
+    {
+      "titulo": "China: Cristã é denunciada pelos pais por ler a Bíblia e ouvir pregações no YouTube",
+      "resumo": "Uma cristã chinesa foi denunciada pelos próprios pais aos serviços de segurança da China por ler a Bíblia e ouvir pregações no YouTube. A mulher relatou ter sofrido agressões físicas e permanecido confinada em casa…",
+      "data": "2026-12-07T16:29:03.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/china-crista-e-denunciada-pelos-pais-por-ler-biblia-e-ouvir-pregacoes-no-youtube.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/07/1958595204-chinesa.png"
+    },
     {
       "titulo": "Igrejas são atacadas na Cisjordânia",
       "resumo": "Líderes cristãos denunciaram ataques, incluindo incêndios e atos de vandalismo",
@@ -8,6 +32,14 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/ataques-a-igrejas-aumentam-tensao-na-palestina/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04220840/View-on-Bethlehem-church-bell-scaled.avif"
+    },
+    {
+      "titulo": "Missionários sobrevivem a ataque de drone em complexo de ajuda humanitária no Sudão",
+      "resumo": "Missionários da organização humanitária cristã Visão Mundial (World Vision) sobreviveram a um ataque de drone na quinta-feira (03), em Nyala, capital do estado de Darfur do Sul, no Sudão . O bombardeio atingiu as…",
+      "data": "2026-12-07T14:34:52.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/missionarios-sobrevivem-ataque-de-drone-em-complexo-de-ajuda-humanitaria-no-sudao.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/07/1547922222-drone-sudao.jpg"
     },
     {
       "titulo": "Menino de nove anos vence o medo com a fé na Síria",
@@ -122,44 +154,12 @@
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/11/25191636/XS_Samman_-Sasha-and-Zhenya-reading-the-Bible-together-22-2026_0033068.avif"
     },
     {
-      "titulo": "Pastor fala dos desafios de evangelizar região chamada de “cemitério de pastores” nos EUA",
-      "resumo": "O pastor e missiólogo Lierte Soares falou sobre os desafios peculiares da missão na Nova Inglaterra, uma região no nordeste dos Estados Unidos, em entrevista ao Guiame . Como um missionário brasileiro, ele criou o…",
-      "data": "2026-12-02T19:25:06.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/mundo-cristao/pastor-fala-dos-desafios-de-evangelizar-regiao-chamada-de-cemiterio-de-pastores-nos-eua.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/2311379801-lierte-soares.jpg"
-    },
-    {
-      "titulo": "Igreja cria ‘túnel de oração’ nas ruas e leva Jesus a motoristas no México",
-      "resumo": "Com faixas evangelísticas e versículos bíblicos, uma igreja tem chamado a atenção ao realizar um túnel de oração nas ruas de Monterrey, no México. A ação acontece mensalmente e leva o Evangelho a motoristas e pedestres…",
-      "data": "2026-12-02T18:28:27.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/igreja-cria-tunel-de-oracao-nas-ruas-e-leva-jesus-motoristas-no-mexico.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/586470651-muitas-pessoas-foram-tocadas-por-deus-durante-acao.jpeg"
-    },
-    {
-      "titulo": "Caio Modesto, apologeta e pesquisador do islamismo, é o novo colunista do Guiame",
-      "resumo": "Com mais de dez anos dedicados à produção de conteúdo cristão e mais de 2 milhões de seguidores nas redes sociais, o teólogo e apologeta Caio Modesto passa a integrar o time de colunistas do Guiame . Com forte presença…",
-      "data": "2026-12-02T17:23:50.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/caio-modesto-apologeta-e-pesquisador-do-islamismo-e-o-novo-colunista-do-guiame.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/903256161-caio-modesto.png"
-    },
-    {
-      "titulo": "Cristãos em alguns países muçulmanos limpam esgoto para sobreviver",
-      "resumo": "No Paquistão, quem desce nos esgotos para desentupir as galerias quase sempre faz parte de uma comunidade cristã. Os cristãos representam cerca de 1,37% da população do país, mas ocupam mais de 80% das vagas de limpeza…",
-      "data": "2026-12-02T16:50:14.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/colunistas/caio-modesto/cristaos-em-alguns-paises-muculmanos-limpam-esgoto-para-sobreviver.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/285321188-trabalho-cristao.png"
-    },
-    {
-      "titulo": "O caso das mulheres afegãs expõe um problema maior: Julgar antes de compreender",
-      "resumo": "Uma notícia sobre mulheres afegãs provocou indignação nas redes sociais e reacendeu o debate sobre a condição feminina sob o regime talibã. Uma reportagem publicada pelo EL PAÍS , em novembro, relatou denúncias de que…",
-      "data": "2026-12-02T16:32:44.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/colunistas/matheus-grismaldi/o-caso-das-mulheres-afegas-expoe-um-problema-maior-julgar-antes-de-compreender.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/02/480791790-mulher-afega.png"
+      "titulo": "Viúva cristã encontra esperança após ataque na Nigéria",
+      "resumo": "A história de Asabe mostra como o apoio pós-trauma pode ser transformador",
+      "data": "2026-12-02T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/viuva-crista-encontra-esperanca-apos-ataque-na-nigeria/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/11/29211716/Landscape-NG_Joanna-and-Asabe-2-2026_0031643.avif"
     }
   ]
 }
