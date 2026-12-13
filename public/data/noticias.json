@@ -1,16 +1,24 @@
 {
-  "geradoEm": "2026-12-12T02:31:32.210Z",
+  "geradoEm": "2026-12-13T01:13:16.844Z",
   "itens": [
     {
+      "titulo": "Primeira Bíblia completa em pashto contemporâneo é publicada",
+      "resumo": "Projeto histórico que torna as Escrituras mais acessíveis a afegãos",
+      "data": "2026-12-12T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/primeira-biblia-completa-em-pashto-contemporaneo/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/09193841/3e41b129-bc7e-46bb-bbac-2568251e8640-1.avif"
+    },
+    {
       "titulo": "Viúva cristã pede oração pela Nigéria",
-      "resumo": "Kangyang perdeu o marido no ataque de deixou mais de 90 mortos no estado de Plateau",
+      "resumo": "Kangyang perdeu o marido no ataque que deixou mais de 90 mortos no estado de Plateau",
       "data": "2026-12-11T18:00:00.000Z",
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/viuva-crista-pede-oracao-pela-nigeria/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/10204452/1440x810-1.avif"
     },
     {
-      "titulo": "Cristãos egípcios relembram dez anos do ataque à igreja Botroseya",
+      "titulo": "Cristãos egípcios relembram dez anos do ataque à Igreja Botroseya",
       "resumo": "Familiares de cristãos mortos no ataque mostram como a esperança em Cristo permanece",
       "data": "2026-12-11T11:00:00.000Z",
       "fonte": "Portas Abertas",
@@ -152,14 +160,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/dois-jovens-cristaos-sao-mortos-na-siria/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04235559/Landscape-SY_Flag-in-The-streets-of-Damascus-Syria-CPA-Fearless-and-suburbs-08-2025_0028221.avif"
-    },
-    {
-      "titulo": "Igrejas são atacadas na Cisjordânia",
-      "resumo": "Líderes cristãos denunciaram ataques, incluindo incêndios e atos de vandalismo",
-      "data": "2026-12-07T15:00:00.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/ataques-a-igrejas-aumentam-tensao-na-palestina/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/04220840/View-on-Bethlehem-church-bell-scaled.avif"
     }
   ]
 }
