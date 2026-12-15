@@ -1,6 +1,14 @@
 {
-  "geradoEm": "2026-12-14T00:58:27.494Z",
+  "geradoEm": "2026-12-15T06:42:48.053Z",
   "itens": [
+    {
+      "titulo": "Refugiado afegão conhece Jesus e passa a ajudar outros cristãos",
+      "resumo": "Hoje, Abdul discipula cristãos refugiados na Ásia Central",
+      "data": "2026-12-14T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/refugiado-afegao-conhece-jesus-e-se-torna-discipulador/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/10191335/4053x2280.avif"
+    },
     {
       "titulo": "Primeira Bíblia completa em pashto contemporâneo é publicada",
       "resumo": "Projeto histórico que torna as Escrituras mais acessíveis a afegãos",
@@ -152,14 +160,6 @@
       "fonte": "Guiame",
       "url": "https://guiame.com.br/gospel/missoes-acao-social/igreja-que-atua-acolhendo-refugiados-leva-cubanas-ao-batismo-em-sp.html",
       "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/4151272519-batismo.jpeg"
-    },
-    {
-      "titulo": "Família perde casa devido à perseguição na Ásia Central",
-      "resumo": "Perseguidores pressionaram a família para que abandonasse a fé",
-      "data": "2026-12-09T11:00:00.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/familia-perde-casa-devido-a-perseguicao-na-asia-central/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/07122806/XS_The-Story-of-Persecution-and-Faithfulness-in-Our-Family-2026_0035826.avif"
     }
   ]
 }
