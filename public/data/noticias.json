@@ -1,6 +1,62 @@
 {
-  "geradoEm": "2026-12-15T06:42:48.053Z",
+  "geradoEm": "2026-12-16T04:21:31.662Z",
   "itens": [
+    {
+      "titulo": "Meninos cristãos são excluídos na escola em Bangladesh",
+      "resumo": "Arko, Antu, Samay e Sagor são rejeitados porque suas famílias são cristãs",
+      "data": "2026-12-15T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/criancas-cristas-sao-excluidas-e-discriminadas-em-bangladesh/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/11154645/Christmas-celebration-in-Bangladesh-for-believers-from-Muslim-backgrounds-1.avif"
+    },
+    {
+      "titulo": "Pastor que fugiu da perseguição no Afeganistão ajuda outros refugiados a conhecer Jesus",
+      "resumo": "Após fugir da perseguição no Afeganistão, um homem conheceu Jesus na Ásia Central e se tornou pastor de uma comunidade de cristãos afegãos. Hoje, ele ajuda outros refugiados a também se renderem a Cristo. Abdul* cresceu…",
+      "data": "2026-12-14T19:55:03.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/pastor-que-fugiu-da-perseguicao-no-afeganistao-ajuda-outros-refugiados-conhecer-jesus.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/1245528329-abdul-evangeliza-refugiados-afegaos-na-asia-central.jpeg"
+    },
+    {
+      "titulo": "Após ser espancado por seguir Jesus, cristão visita agressor no hospital: “Eu o perdoei”",
+      "resumo": "Depois de ser espancado e esfaqueado por abandonar o islamismo, um cristão surpreendeu o próprio agressor ao visitá-lo no hospital e perdoá-lo, na Etiópia . Lencho, que antes era imã (líder religioso muçulmano), aceitou…",
+      "data": "2026-12-14T18:56:50.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/apos-ser-espancado-por-seguir-jesus-cristao-visita-agressor-no-hospital-eu-o-perdoei.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/1578038328-lencho-visitou-seu-agressor-no-hospital-e-o-perdoou.jpeg"
+    },
+    {
+      "titulo": "Culto ao ar livre leva 113 pessoas a Jesus no DF: “O Senhor estava presente”",
+      "resumo": "Um culto ao ar livre atraiu milhares de pessoas para adorar e buscar a Deus, no Distrito Federal, na última sexta-feira (11). A multidão, formada principalmente por jovens, se reuniu no Teatro de Arena do Guará para uma…",
+      "data": "2026-12-14T18:18:07.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/culto-ao-ar-livre-leva-113-pessoas-jesus-no-df-o-senhor-estava-presente.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/4006547630-culto.jpeg"
+    },
+    {
+      "titulo": "Cristão é torturado em cativeiro na Síria e captores exigem 120 kg de ouro pelo resgate",
+      "resumo": "Um joalheiro cristão foi sequestrado por criminosos desconhecidos e está em cativeiro há mais de 50 dias, na Síria . Segundo o jornal France 24, Maher Sankari, de 38 anos, foi raptado em 19 de outubro na cidade de…",
+      "data": "2026-12-14T16:06:43.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/noticias/cristao-e-torturado-em-cativeiro-na-siria-e-captores-exigem-120-kg-de-ouro-pelo-resgate.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/2208761871-maher-sankari.jpeg"
+    },
+    {
+      "titulo": "Cristã é demitida por não retirar versículo de e-mail: “Não me envergonho do Evangelho”",
+      "resumo": "Uma cristã de 62 anos foi demitida nos EUA após se recusar a retirar um versículo bíblico da assinatura de seu e-mail profissional. A mensagem que motivou sua demissão dizia: “Lucas 1:37 – Pois com Deus nada será…",
+      "data": "2026-12-14T14:10:25.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/noticias/crista-e-demitida-por-nao-retirar-versiculo-de-e-mail-nao-me-envergonho-do-evangelho.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/1579022966-andrea-garcia.png"
+    },
+    {
+      "titulo": "Como a Bíblia chegou ao Brasil? Conheça o papel dos primeiros missionários",
+      "resumo": "Hoje, basta abrir um aplicativo no celular para ter acesso à Bíblia em diferentes traduções. Mas houve um tempo em que encontrar uma Bíblia em português no Brasil era uma tarefa difícil. Para que a Palavra de Deus…",
+      "data": "2026-12-14T11:01:12.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/mundo-cristao/como-biblia-chegou-ao-brasil-conheca-o-papel-dos-primeiros-missionarios.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/3022665647-ilustracao-missionarios-brasil.jpeg"
+    },
     {
       "titulo": "Refugiado afegão conhece Jesus e passa a ajudar outros cristãos",
       "resumo": "Hoje, Abdul discipula cristãos refugiados na Ásia Central",
@@ -104,62 +160,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/toda-pessoa-tem-o-direito-de-saber-quem-e-jesus/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2025/12/irmao-andre-e-refugiado-no-afeganistao.avif"
-    },
-    {
-      "titulo": "Pastor russo entra na lista de ‘terroristas’ e é condenado a prisão após criticar guerra",
-      "resumo": "Um pastor russo está sendo perseguido pelo governo de Putin após criticar a invasão da Ucrânia pela Rússia. Yury Sipko, de 74 anos, atuava como chefe da União Batista Evangélica Russa até ser processado criminalmente…",
-      "data": "2026-12-09T20:10:47.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/pastor-russo-entra-na-lista-de-terroristas-e-e-condenado-prisao-apos-criticar-guerra.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/864795218-yury-sipko.jpeg"
-    },
-    {
-      "titulo": "Igreja serve ceia de Natal a pessoas necessitadas: “A mesa de Jesus é para todos”",
-      "resumo": "Uma igreja serviu uma ceia de Natal a pessoas necessitadas em Osasco, São Paulo, na última segunda-feira. Membros da Igreja Simples montaram uma grande mesa ao ar livre na rua para moradores em vulnerabilidade social e…",
-      "data": "2026-12-09T19:00:53.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/igreja-serve-ceia-de-natal-pessoas-necessitadas-mesa-de-jesus-e-para-todos.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/905872304-ceia.jpeg"
-    },
-    {
-      "titulo": "Pastor é condenado a 6 anos de prisão por distribuir Bíblias em áudio na China",
-      "resumo": "Um pastor foi condenado a seis anos e seis meses de prisão por distribuir aparelhos de áudio com gravações da Bíblia e de suas pregações na China . A decisão foi anunciada na última terça-feira (8), durante uma…",
-      "data": "2026-12-09T15:49:31.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/pastor-e-condenado-6-anos-de-prisao-por-distribuir-biblias-em-audio-na-china.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/3247038703-o-pastor-huang-yizi.jpeg"
-    },
-    {
-      "titulo": "Proibidos de entrar na própria igreja, pastores são condenados por “invasão” no Sudão",
-      "resumo": "Quatro pastores e uma funcionária da Igreja de Cristo do Sudão ( Sudanese Church of Christ – SCOC) foram condenados pela Justiça sudanesa sob a acusação de invasão de propriedade por entrarem nas instalações de sua…",
-      "data": "2026-12-09T15:14:08.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/proibidos-de-entrar-na-propria-igreja-pastores-sao-condenados-por-invasao-no-sudao.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/2384501045-pastores-sudao.jpg"
-    },
-    {
-      "titulo": "Mulher volta a enxergar após oração e celebra cura dançando na África do Sul",
-      "resumo": "Uma cega voltou a enxergar após receber oração durante uma cruzada evangelística na Cidade do Cabo, na África do Sul. Além de recuperar a visão, a mulher também foi curada de outros problemas de saúde e dançou ao…",
-      "data": "2026-12-09T13:49:47.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/mulher-volta-enxergar-apos-oracao-e-celebra-cura-dancando-na-africa-do-sul.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/1483396144-mulher-voltou-enxergar-apos-oracoes.jpeg"
-    },
-    {
-      "titulo": "Cerca de 1.700 cristãos foram mortos na República Democrática do Congo em menos de 2 anos",
-      "resumo": "Cerca de 1.700 cristãos foram assassinados por extremistas islâmicos no nordeste da República Democrática do Congo (RD Congo) desde o Natal de 2024, segundo levantamento divulgado na segunda-feira (07) pela organização…",
-      "data": "2026-12-09T13:49:38.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/cerca-de-1700-cristaos-foram-mortos-na-republica-democratica-do-congo-em-menos-de-2-anos.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/1350450824-extremistas-islamicos.png"
-    },
-    {
-      "titulo": "Igreja que atua acolhendo refugiados leva cubanas ao batismo em SP",
-      "resumo": "Duas cubanas aceitaram Jesus e foram batizadas após serem acolhidas pela Igreja da Cidade, em São José dos Campos (SP). No último domingo (6), Yanet e Iliana, duas irmãs cubanas que vieram para o Brasil, desceram às…",
-      "data": "2026-12-09T13:25:43.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/igreja-que-atua-acolhendo-refugiados-leva-cubanas-ao-batismo-em-sp.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/09/4151272519-batismo.jpeg"
     }
   ]
 }
