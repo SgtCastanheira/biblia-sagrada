@@ -1,6 +1,30 @@
 {
-  "geradoEm": "2026-12-17T15:50:13.503Z",
+  "geradoEm": "2026-12-18T15:47:32.143Z",
   "itens": [
+    {
+      "titulo": "Impacto de Natal em famílias da Ásia Central",
+      "resumo": "Durante o mês de dezembro, famílias são alcançadas na Ásia Central",
+      "data": "2026-12-18T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/esperanca-para-familias-da-asia-central/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/18044625/XS_Christmas-party-and-handing-out-gift-boxes-Sasha-and-Zhenya-were-present.avif"
+    },
+    {
+      "titulo": "Organização cristã manifesta preocupação com ataques a locais de culto na Europa",
+      "resumo": "Ataques contra locais de culto e ameaças de morte contra pessoas que se converteram ao cristianismo têm gerado preocupação em diversos países da Europa, levantando questionamentos sobre a proteção à liberdade religiosa…",
+      "data": "2026-12-17T14:18:09.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/organizacao-crista-manifesta-preocupacao-com-ataques-locais-de-culto-na-europa.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/17/736471686-ataques-igrejas.png"
+    },
+    {
+      "titulo": "Missão acolhe jovens de aldeias atacadas na África: “100% aceitaram a Cristo”",
+      "resumo": "A violência em Burkina Faso tem impedido jovens cristãs de voltarem para suas famílias neste Natal. Muitas delas vivem em regiões afetadas por conflitos armados, onde igrejas são atacadas e líderes cristãos foram…",
+      "data": "2026-12-17T14:02:24.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/missao-acolhe-jovens-de-aldeias-atacadas-na-africa-100-aceitaram-cristo.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/17/1579896937-alunas-passaram-o-natal-na-escola-devido-aos-conflitos-armados-no-pais.jpeg"
+    },
     {
       "titulo": "Dois cristãos são decapitados em Moçambique por sua fé",
       "resumo": "O ataque foi realizado por extremistas em Cabo Delgado",
@@ -8,6 +32,30 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/dois-cristaos-sao-decapitados-em-mocambique/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/16161907/6000x3375-1-1.avif"
+    },
+    {
+      "titulo": "Homem chora após missão pagar liberdade de sua família escravizada no Paquistão",
+      "resumo": "Um homem que vivia escravizado em uma fábrica de tijolos junto com a família chorou de emoção ao saber que uma missão pagou por sua libertação , no Paquistão. “Não era uma dívida de carro ou de casa, mas a dívida de ser…",
+      "data": "2026-12-16T18:50:13.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/homem-chora-apos-missao-pagar-liberdade-de-sua-familia-escravizada-no-paquistao.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/16/2495650241-familia.jpeg"
+    },
+    {
+      "titulo": "Idosa de 83 anos recupera a visão e pede a cirurgião para batizá-la na Venezuela",
+      "resumo": "Uma idosa de 83 anos que passou anos sem enxergar voltou a ver após passar por uma cirurgia de catarata na Venezuela . Emocionada ao recuperar a visão, ela entregou sua vida a Jesus e pediu para ser batizada pelo…",
+      "data": "2026-12-16T13:57:21.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/idosa-de-83-anos-recupera-visao-e-pede-cirurgiao-para-batiza-la-na-venezuela.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/16/1404764530-o-batismo-de-hilda.jpeg"
+    },
+    {
+      "titulo": "Pastor ajuda idoso de 90 anos a superar medo da água e torna batismo acessível",
+      "resumo": "O vídeo de um idoso de 90 anos que foi batizado no último domingo (13) está comovendo muitas pessoas nas redes sociais. O idoso estava entre os novos convertidos que deram testemunho público de sua fé em Jesus no…",
+      "data": "2026-12-16T13:19:46.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/pastor-ajuda-idoso-de-90-anos-superar-medo-da-agua-e-torna-batismo-acessivel.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/16/3834015843-idoso.jpeg"
     },
     {
       "titulo": "Cristãos são atacados durante celebração de Natal no Nepal",
@@ -90,30 +138,6 @@
       "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/4006547630-culto.jpeg"
     },
     {
-      "titulo": "Cristão é torturado em cativeiro na Síria e captores exigem 120 kg de ouro pelo resgate",
-      "resumo": "Um joalheiro cristão foi sequestrado por criminosos desconhecidos e está em cativeiro há mais de 50 dias, na Síria . Segundo o jornal France 24, Maher Sankari, de 38 anos, foi raptado em 19 de outubro na cidade de…",
-      "data": "2026-12-14T16:06:43.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/cristao-e-torturado-em-cativeiro-na-siria-e-captores-exigem-120-kg-de-ouro-pelo-resgate.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/2208761871-maher-sankari.jpeg"
-    },
-    {
-      "titulo": "Cristã é demitida por não retirar versículo de e-mail: “Não me envergonho do Evangelho”",
-      "resumo": "Uma cristã de 62 anos foi demitida nos EUA após se recusar a retirar um versículo bíblico da assinatura de seu e-mail profissional. A mensagem que motivou sua demissão dizia: “Lucas 1:37 – Pois com Deus nada será…",
-      "data": "2026-12-14T14:10:25.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/crista-e-demitida-por-nao-retirar-versiculo-de-e-mail-nao-me-envergonho-do-evangelho.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/1579022966-andrea-garcia.png"
-    },
-    {
-      "titulo": "Como a Bíblia chegou ao Brasil? Conheça o papel dos primeiros missionários",
-      "resumo": "Hoje, basta abrir um aplicativo no celular para ter acesso à Bíblia em diferentes traduções. Mas houve um tempo em que encontrar uma Bíblia em português no Brasil era uma tarefa difícil. Para que a Palavra de Deus…",
-      "data": "2026-12-14T11:01:12.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/mundo-cristao/como-biblia-chegou-ao-brasil-conheca-o-papel-dos-primeiros-missionarios.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/14/3022665647-ilustracao-missionarios-brasil.jpeg"
-    },
-    {
       "titulo": "Refugiado afegão conhece Jesus e passa a ajudar outros cristãos",
       "resumo": "Hoje, Abdul discipula cristãos refugiados na Ásia Central",
       "data": "2026-12-14T11:00:00.000Z",
@@ -128,30 +152,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/primeira-biblia-completa-em-pashto-contemporaneo/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/09193841/3e41b129-bc7e-46bb-bbac-2568251e8640-1.avif"
-    },
-    {
-      "titulo": "OEA aprova resolução que protege direito de cristãos celebrarem o Natal sem perseguição",
-      "resumo": "A Organização dos Estados Americanos (OEA) aprovou uma resolução que protege o direito dos cristãos celebrarem o Natal sem sofrerem perseguição religiosa no continente americano. A proposta, sugerida pelos Estados…",
-      "data": "2026-12-11T20:03:19.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/oea-aprova-resolucao-que-protege-direito-de-cristaos-celebrarem-o-natal-sem-perseguicao.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/11/3401884399-oea.jpeg"
-    },
-    {
-      "titulo": "Jovens levam Jesus a universitários durante evento esportivo no RJ",
-      "resumo": "Jovens cristãos aproveitaram um torneio universitário de Medicina para falar de Jesus a estudantes em Valença, no Rio de Janeiro . Durante três dias de evangelismo, eles ofereceram orações, alimentos e testemunharam…",
-      "data": "2026-12-11T18:49:34.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/jovens-levam-jesus-universitarios-durante-evento-esportivo-no-rj.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/11/4200975510-dezenas-de-voluntarios-participaram-da-acao-universitaria-no-rio.jpeg"
-    },
-    {
-      "titulo": "Paul Washer anuncia afastamento de sua missão para tratar problemas de saúde",
-      "resumo": "O pastor Paul Washer , fundador e pregador da HeartCry Missionary Society, irá se afastar temporariamente do ministério para cuidar de sua saúde e descansar. Em um comunicado divulgado na semana passada, a HeartCry…",
-      "data": "2026-12-11T18:34:05.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/paul-washer-anuncia-afastamento-de-sua-missao-para-tratar-problemas-de-saude.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/11/2742831646-paul-washer.jpg"
     },
     {
       "titulo": "Viúva cristã pede oração pela Nigéria",
