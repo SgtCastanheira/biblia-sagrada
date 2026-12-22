@@ -1,6 +1,22 @@
 {
-  "geradoEm": "2026-12-21T19:01:23.043Z",
+  "geradoEm": "2026-12-22T16:49:51.162Z",
   "itens": [
+    {
+      "titulo": "Refugiados norte-coreanos recebem abrigo e alimentos",
+      "resumo": "As casas seguras oferecem segurança e contato com o evangelho",
+      "data": "2026-12-22T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/refugiados-norte-coreanos-recebem-abrigo-e-alimentos/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/01/23191924/foto-representativa-de-refugiados-norte-coreanos-lendo-Biblia.avif"
+    },
+    {
+      "titulo": "Mesmo entre as cinzas, cristãos seguem adorando a Deus em igreja incendiada na Nigéria",
+      "resumo": "A destruição de um templo pelo fogo não impediu uma comunidade cristã no estado de Plateau, na Nigéria, de continuar se reunindo para cultuar a Deus, em um testemunho de fé e perseverança diante da perseguição religiosa…",
+      "data": "2026-12-21T14:27:41.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/mesmo-entre-cinzas-cristaos-seguem-adorando-deus-em-igreja-incendiada-na-nigeria.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/21/4163593256-cristaos-nigeria.png"
+    },
     {
       "titulo": "Cristãs são agredidas e ameaçadas por familiares na Ásia Central",
       "resumo": "Mulheres de origem muçulmana enfrentam pressão para abandonar Jesus",
@@ -144,22 +160,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/dois-cristaos-sao-decapitados-em-mocambique/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/16161907/6000x3375-1-1.avif"
-    },
-    {
-      "titulo": "Homem chora após missão pagar liberdade de sua família escravizada no Paquistão",
-      "resumo": "Um homem que vivia escravizado em uma fábrica de tijolos junto com a família chorou de emoção ao saber que uma missão pagou por sua libertação , no Paquistão. “Não era uma dívida de carro ou de casa, mas a dívida de ser…",
-      "data": "2026-12-16T18:50:13.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/homem-chora-apos-missao-pagar-liberdade-de-sua-familia-escravizada-no-paquistao.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/16/2495650241-familia.jpeg"
-    },
-    {
-      "titulo": "Idosa de 83 anos recupera a visão e pede a cirurgião para batizá-la na Venezuela",
-      "resumo": "Uma idosa de 83 anos que passou anos sem enxergar voltou a ver após passar por uma cirurgia de catarata na Venezuela . Emocionada ao recuperar a visão, ela entregou sua vida a Jesus e pediu para ser batizada pelo…",
-      "data": "2026-12-16T13:57:21.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/idosa-de-83-anos-recupera-visao-e-pede-cirurgiao-para-batiza-la-na-venezuela.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/16/1404764530-o-batismo-de-hilda.jpeg"
     }
   ]
 }
