@@ -1,6 +1,14 @@
 {
-  "geradoEm": "2026-12-24T16:32:13.855Z",
+  "geradoEm": "2026-12-25T16:37:34.273Z",
   "itens": [
+    {
+      "titulo": "Cristã celebra primeiro Natal com os filhos na Nigéria",
+      "resumo": "Fatima encontrou abrigo após a própria família ameaçá-la por causa da fé em Jesus",
+      "data": "2026-12-25T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/crista-na-nigeria-celebra-primeiro-natal-apos-conversao/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/17225119/Landscape-NG_BMB-and-her-children-decorate-Christmas-tree-2026_0036049.avif"
+    },
     {
       "titulo": "Ore pelas crianças cristãs africanas neste Natal",
       "resumo": "Conheça os desafios enfrentados por crianças cristãs em cinco países",
@@ -8,6 +16,54 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/natal-criancas-cristas-na-africa-precisam-de-oracao/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/17194757/1920x1080.avif"
+    },
+    {
+      "titulo": "Estado Islâmico está caçando e decapitando cristãos em países da África",
+      "resumo": "Cristãos estão sendo caçados e decapitados por terroristas do Estado Islâmico em diferentes países da África. Em Moçambique, extremistas chegam a perguntar o nome das pessoas para identificar quem segue Jesus e separar…",
+      "data": "2026-12-23T20:16:24.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/estado-islamico-esta-cacando-e-decapitando-cristaos-em-paises-da-africa.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/2186867059-cristaos-enfrentam-perseguicao-de-terroristas-ligados-ao-estado-islamico-na-africa.jpeg"
+    },
+    {
+      "titulo": "Colômbia rompe relações com Cuba e Nicarágua e denuncia perseguição religiosa",
+      "resumo": "O presidente da Colômbia, Abelardo De La Espriella , anunciou o rompimento das relações diplomáticas com Cuba e Nicarágua, denunciando as sistemáticas violações dos direitos humanos cometidas pelos governos dos dois…",
+      "data": "2026-12-23T16:10:25.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/noticias/colombia-rompe-relacoes-com-cuba-e-nicaragua-e-denuncia-perseguicao-religiosa.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/4288130200-abelardo-de-la-espriella.jpg"
+    },
+    {
+      "titulo": "Homem é tocado por louvor em evangelismo nas ruas: “Deus marcou esse encontro”",
+      "resumo": "A banda cristã Get Worship impactou a vida de um homem ao compartilhar o amor de Deus em uma abordagem nas ruas. Por meio de um evangelismo criativo , os músicos louvaram e acolheram o rapaz que estava enfrentando um…",
+      "data": "2026-12-23T15:12:04.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/homem-e-tocado-por-louvor-em-evangelismo-nas-ruas-deus-marcou-esse-encontro.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/1847195676-banda-crista-louvou-durante-acao-nas-ruas.jpeg"
+    },
+    {
+      "titulo": "O futuro do cristianismo passa por África: estudo prevê mudança histórica até 2070",
+      "resumo": "Durante muito tempo, quando se falava sobre a influência do cristianismo no mundo, os olhares se voltavam sobretudo para a Europa e a América do Norte. Essa referência, no entanto, está mudando. Um estudo do Pew…",
+      "data": "2026-12-23T13:56:12.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/colunistas/matheus-grismaldi/o-futuro-do-cristianismo-passa-por-africa-estudo-preve-mudanca-historica-ate-2070.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/536836092-cristaos-africa.png"
+    },
+    {
+      "titulo": "Jovens pregam Jesus nas ruas do Distrito da Luz Vermelha: “Corações foram conquistados”",
+      "resumo": "Jovens cristãos foram às ruas do famoso Distrito da Luz Vermelha , em Amsterdã, na Holanda, para adorar a Deus e pregar o Evangelho. Em meio a um dos bairros mais conhecidos pela prostituição na Europa, os cristãos…",
+      "data": "2026-12-23T13:15:29.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/missoes-acao-social/jovens-pregam-jesus-nas-ruas-do-distrito-da-luz-vermelha-coracoes-foram-conquistados.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/915386200-acao-evangelistica-no-distrito-da-luz-vermelha.jpeg"
+    },
+    {
+      "titulo": "Retrospectiva 2026: Avivamentos e batismos em massa marcaram o ano pelo mundo",
+      "resumo": "De grandes centros urbanos a comunidades de difícil acesso, a mensagem do Evangelho atravessou fronteiras em 2026. Movimentos de avivamento, cruzadas evangelísticas, batismos e iniciativas missionárias marcaram o ano em…",
+      "data": "2026-12-23T12:38:09.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/gospel/noticias/retrospectiva-2026-avivamentos-e-batismos-em-massa-marcaram-o-ano-pelo-mundo.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/23/1550654497-retrospectiva-missoes.png"
     },
     {
       "titulo": "Cristãos secretos celebram Natal com crianças refugiadas",
@@ -98,68 +154,12 @@
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/02/12121137/Banner-pastor-Koh.avif"
     },
     {
-      "titulo": "Ex-jogador brasileiro se torna pastor em Luxemburgo e igreja batiza 300 pessoas",
-      "resumo": "Oseias Luiz Ferreira construiu uma carreira de sucesso no futebol internacional, mas não conseguiu fugir do chamado de Deus para ser missionário em um dos menores países da Europa . Em entrevista ao Guiame , o…",
-      "data": "2026-12-18T19:07:27.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/ex-jogador-brasileiro-se-torna-pastor-em-luxemburgo-e-igreja-batiza-300-pessoas.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/18/3155179481-oseias.jpg"
-    },
-    {
-      "titulo": "Missão entrega 50 casas a atingidos por enchente com ajuda de Luciano Hang e Minotauro",
-      "resumo": "Na quinta-feira (17), a Aliança Evangélica, junto com Luciano Hang e Minotauro , entregou 50 casas a famílias atingidas pela enchente de 2024 no Rio Grande do Sul. A organização cristã se uniu com o dono da Havan e o…",
-      "data": "2026-12-18T18:40:31.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/missao-entrega-50-casas-atingidos-por-enchente-com-ajuda-de-luciano-hang-e-minotauro.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/18/3570741894-casas.jpeg"
-    },
-    {
-      "titulo": "Mais de 100 extremistas hindus atacam cristãos em celebração de Natal no Nepal",
-      "resumo": "Mais de 30 cristãos foram atacados por extremistas hindus durante uma celebração de Natal no Nepal , após um grupo de extremistas hindus invadir o local. O ataque aconteceu em 21 de dezembro de 2025, quando o pastor…",
-      "data": "2026-12-18T18:37:34.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/mais-de-100-extremistas-hindus-atacam-cristaos-em-celebracao-de-natal-no-nepal.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/18/2087973881-alem-das-agressoes-os-cristaos-foram-impedidos-de-realizar-novos-cultos.jpeg"
-    },
-    {
-      "titulo": "“Minha casa é meu maior campo missionário”, diz nova colunista do Guiame",
-      "resumo": "O Guiame apresenta sua nova colunista, Luana Novaes, jornalista e chefe de redação do portal, que passa a compartilhar com os leitores reflexões sobre fé, maternidade, família e o propósito de Deus para a vida da…",
-      "data": "2026-12-18T17:30:49.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/noticias/minha-casa-e-meu-maior-campo-missionario-diz-nova-colunista-do-guiame.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/18/318517954-luana-novaes.png"
-    },
-    {
       "titulo": "Tribunal do Paquistão absolve cristão acusado de blasfêmia após três anos de prisão",
       "resumo": "Na quinta-feira (17), um tribunal de Islamabad absolveu o cristão Ishtiaq Saleem, de 34 anos, acusado de blasfêmia no Paquistão . Segundo o Morning Star News, Saleem, que trabalha com saneamento e é pai de um menino…",
       "data": "2026-12-18T17:17:05.000Z",
       "fonte": "Gospel Prime",
       "url": "https://gospelprime.com.br/tribunal-paquistao-absolve-cristao-acusado-blasfemia-141270/",
       "thumbnail": "https://gospelprime.com.br/wp-content/uploads/pk-ishtiaq-saleem-msn-lg.webp"
-    },
-    {
-      "titulo": "Impacto de Natal em famílias da Ásia Central",
-      "resumo": "Durante o mês de dezembro, famílias são alcançadas na Ásia Central",
-      "data": "2026-12-18T11:00:00.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/esperanca-para-familias-da-asia-central/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/18044625/XS_Christmas-party-and-handing-out-gift-boxes-Sasha-and-Zhenya-were-present.avif"
-    },
-    {
-      "titulo": "Dois cristãos são decapitados em Moçambique por sua fé",
-      "resumo": "O ataque foi realizado por extremistas em Cabo Delgado",
-      "data": "2026-12-17T11:00:43.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/dois-cristaos-sao-decapitados-em-mocambique/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/16161907/6000x3375-1-1.avif"
-    },
-    {
-      "titulo": "Cristãos são atacados durante celebração de Natal no Nepal",
-      "resumo": "Pastor e membros de igreja foram agredidos por um grupo de aproximadamente 150 pessoas",
-      "data": "2026-12-16T11:00:00.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/cristaos-sao-atacados-durante-celebracao-de-natal-no-nepal/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/11181920/Landscape-NP_Pastor-Padams-family-2026_0033806.avif"
     }
   ]
 }
