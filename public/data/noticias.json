@@ -1,6 +1,14 @@
 {
-  "geradoEm": "2026-12-25T16:37:34.273Z",
+  "geradoEm": "2026-12-26T15:43:43.651Z",
   "itens": [
+    {
+      "titulo": "Novos confrontos na Síria aumentam tensão em Suwayda",
+      "resumo": "Combates entre forças do governo e milícia drusa deixam um morto e dez feridos",
+      "data": "2026-12-26T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/confrontos-na-siria-deixam-mortos-e-feridos-em-suwayda/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/24151806/Landscape-SY_Houses-and-olive-yards-in-rural-northern-Syria-2026_0035513.avif"
+    },
     {
       "titulo": "Cristã celebra primeiro Natal com os filhos na Nigéria",
       "resumo": "Fatima encontrou abrigo após a própria família ameaçá-la por causa da fé em Jesus",
@@ -8,6 +16,14 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/crista-na-nigeria-celebra-primeiro-natal-apos-conversao/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/17225119/Landscape-NG_BMB-and-her-children-decorate-Christmas-tree-2026_0036049.avif"
+    },
+    {
+      "titulo": "Natal, Deus em missão",
+      "resumo": "Deus teve um único Filho e fez dele um missionário. David Livingstone (1813 – 1873) Muitos foram e são aqueles que deixando sua terra natal e seus parentes, partem para terras distantes para falar do amor de Deus. Eles…",
+      "data": "2026-12-24T16:24:57.000Z",
+      "fonte": "Guiame",
+      "url": "https://guiame.com.br/colunistas/eguinaldo-helio/natal-deus-em-missao.html",
+      "thumbnail": "https://media.guiame.com.br/archives/2026/12/24/1401784615-jesus.png"
     },
     {
       "titulo": "Ore pelas crianças cristãs africanas neste Natal",
@@ -122,14 +138,6 @@
       "thumbnail": "https://media.guiame.com.br/archives/2026/12/21/2018468732-joao-basques-reuniu-centenas-de-pessoas-para-ouvir-o-evangelho-na-favela.jpeg"
     },
     {
-      "titulo": "Mesmo entre as cinzas, cristãos seguem adorando a Deus em igreja incendiada na Nigéria",
-      "resumo": "A destruição de um templo pelo fogo não impediu uma comunidade cristã no estado de Plateau, na Nigéria, de continuar se reunindo para cultuar a Deus, em um testemunho de fé e perseverança diante da perseguição religiosa…",
-      "data": "2026-12-21T14:27:41.000Z",
-      "fonte": "Guiame",
-      "url": "https://guiame.com.br/gospel/missoes-acao-social/mesmo-entre-cinzas-cristaos-seguem-adorando-deus-em-igreja-incendiada-na-nigeria.html",
-      "thumbnail": "https://media.guiame.com.br/archives/2026/12/21/4163593256-cristaos-nigeria.png"
-    },
-    {
       "titulo": "Cristãs são agredidas e ameaçadas por familiares na Ásia Central",
       "resumo": "Mulheres de origem muçulmana enfrentam pressão para abandonar Jesus",
       "data": "2026-12-21T11:00:00.000Z",
@@ -152,14 +160,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/tribunal-da-malasia-adia-decisao-sobre-o-caso-raymond-koh/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/02/12121137/Banner-pastor-Koh.avif"
-    },
-    {
-      "titulo": "Tribunal do Paquistão absolve cristão acusado de blasfêmia após três anos de prisão",
-      "resumo": "Na quinta-feira (17), um tribunal de Islamabad absolveu o cristão Ishtiaq Saleem, de 34 anos, acusado de blasfêmia no Paquistão . Segundo o Morning Star News, Saleem, que trabalha com saneamento e é pai de um menino…",
-      "data": "2026-12-18T17:17:05.000Z",
-      "fonte": "Gospel Prime",
-      "url": "https://gospelprime.com.br/tribunal-paquistao-absolve-cristao-acusado-blasfemia-141270/",
-      "thumbnail": "https://gospelprime.com.br/wp-content/uploads/pk-ishtiaq-saleem-msn-lg.webp"
     }
   ]
 }
