@@ -1,6 +1,14 @@
 {
-  "geradoEm": "2026-12-26T15:43:43.651Z",
+  "geradoEm": "2026-12-27T16:14:20.695Z",
   "itens": [
+    {
+      "titulo": "Retrospectiva Portas Abertas 2026: unidos pela Igreja Perseguida",
+      "resumo": "Confira alguns dos principais acontecimentos desse ano",
+      "data": "2026-12-27T11:00:00.000Z",
+      "fonte": "Portas Abertas",
+      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/retrospectiva-portas-abertas-2026/",
+      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/27043936/Arise-Africa-Tree-6-2024_0021291.avif"
+    },
     {
       "titulo": "Novos confrontos na Síria aumentam tensão em Suwayda",
       "resumo": "Combates entre forças do governo e milícia drusa deixam um morto e dez feridos",
@@ -152,14 +160,6 @@
       "fonte": "Portas Abertas",
       "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/criancas-recitam-o-pai-nosso-em-igreja-na-etiopia/",
       "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/12/15193534/9b7a1499-6043-40e3-bab5-e18248e21c63.avif"
-    },
-    {
-      "titulo": "Decisão sobre caso do pastor Raymond Koh é adiada",
-      "resumo": "Governo contesta indenização concedida à família do pastor desaparecido em 2017",
-      "data": "2026-12-19T11:00:00.000Z",
-      "fonte": "Portas Abertas",
-      "url": "https://portasabertas.org.br/noticias/cristaos-perseguidos/tribunal-da-malasia-adia-decisao-sobre-o-caso-raymond-koh/",
-      "thumbnail": "https://sitepa.s3.amazonaws.com/wp-content/uploads/br/2026/02/12121137/Banner-pastor-Koh.avif"
     }
   ]
 }
